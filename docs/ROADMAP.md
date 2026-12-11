@@ -18,7 +18,7 @@
 - [x] macOS / Windows backend boundaries
 - [x] Managed backend lifecycle with create/capture/stop/destroy rollback tests
 - [x] Product quality gates documented
-- [ ] CI green on all host/receiver jobs
+- [x] CI green on all host/receiver jobs
 
 ## M1 — Native display creation
 
@@ -99,6 +99,8 @@
 - [ ] QUIC + TLS 1.3 for Wi-Fi/LAN
 - [x] Post-pairing frame protection policy/codec
 - [x] Authenticated encrypted DMP-over-TCP binding for Apple↔macOS (ECDH/HKDF/ChaChaPoly)
+- [x] Windows CNG secure-session + protected-frame primitive matching the DMP directional HKDF/ChaChaPoly boundary
+- [ ] Wire Windows pairing-bound P-256 ECDH + protected codec into the live network service
 - [ ] TCP + TLS binding (optional/alternative reviewed binding)
 - [ ] macOS usbmux host transport
 - [ ] Windows usbmux-compatible host transport
@@ -151,7 +153,7 @@
 - [x] Bounded malformed pairing attempts + challenge-bound response
 - [x] Generic Bonjour receiver identity (no configured device-name leak)
 - [x] Windows native DMP framing/sequence contract
-- [ ] Apple receiver CI build confirmed green
+- [x] Apple receiver CI build confirmed green
 - [x] First-run Local Network permission education before Bonjour/listener startup
 - [ ] Production transport security review / TLS 1.3 or equivalent binding
 - [x] Fail-closed encrypted DMP frame codec and encrypted-wire payload validation
