@@ -113,7 +113,7 @@
 - [x] Apply adaptive stream raster to ScreenCaptureKit + VideoToolbox on the macOS development path
 - [x] Deterministic authenticated Wi-Fi/Ethernet/USB handoff policy in shared core
 - [ ] Wire the handoff policy into live Wi-Fi ↔ USB transports
-- [x] Windows receiver-driven adaptive bitrate/raster controller with the same 100/85/75/67% hysteresis policy as macOS
+- [x] Windows receiver-driven adaptive bitrate/raster controller with the same 100/85/75/67% hysteresis policy as macOS, including decode and presentation queue pressure
 - [ ] Wire authenticated Windows receiver telemetry into the adaptive controller and live MFT/raster pipeline
 
 ## M4 — Touch and input
