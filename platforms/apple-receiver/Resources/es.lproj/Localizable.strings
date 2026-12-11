@@ -85,3 +85,16 @@
 "feedback.comment" = "Comentario";
 "feedback.suggestion" = "Sugerencia";
 "feedback.other" = "Otro";
+
+"settings.support.section" = "Soporte";
+"settings.support.feedback" = "Dudas, sugerencias y feedback";
+"settings.support.issues" = "Abrir Issues de GitHub";
+"feedback.github.title" = "Feedback";
+"feedback.type" = "Tipo";
+"feedback.category.question" = "Duda";
+"feedback.category.suggestion" = "Sugerencia";
+"feedback.category.bug" = "Error";
+"feedback.category.feedback" = "Feedback general";
+"feedback.privacy" = "No incluyas contraseñas, secretos de emparejamiento, detalles privados de red ni otra información sensible.";
+"feedback.github.send" = "Abrir en GitHub";
+"feedback.review" = "GitHub se abrirá para que revises y publiques el reporte tú mismo.";
