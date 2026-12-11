@@ -104,3 +104,8 @@ The active TCP listener/connection now install the codec from pairing-bound ephe
 ## Sequence-space exhaustion
 
 A DMP transport connection must close after sequence `0xFFFFFFFF` is emitted or accepted. Sequence numbers do not wrap to zero inside an authenticated connection. A new connection must perform the normal authenticated session setup and derive fresh session keys before traffic resumes.
+
+
+## Transport handoff trust
+
+Transport handoff never transfers trust merely because a new physical path appears. A candidate binding must complete authentication and match the identity of the peer already attached to the active session before the policy can switch transports. USB is therefore treated as a lower-jitter medium, not as an authentication mechanism.
