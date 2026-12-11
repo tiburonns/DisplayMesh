@@ -76,18 +76,25 @@
 
 "diagnostics.decodeQueue" = "DQ %lld";
 "diagnostics.presentationQueue" = "PQ %lld";
+"feedback.title" = "Bugs, comments & suggestions";
+"feedback.category" = "Category";
+"feedback.message" = "Message";
+"feedback.send" = "Continue in email";
+"feedback.emailDraft" = "Your email app opens with a draft. Review and send it there.";
+"feedback.bug" = "Bug";
+"feedback.comment" = "Comment";
+"feedback.suggestion" = "Suggestion";
+"feedback.other" = "Other";
 
 "settings.support.section" = "Support";
 "settings.support.feedback" = "Questions, suggestions and feedback";
 "settings.support.issues" = "Open GitHub Issues";
-"feedback.title" = "Feedback";
+"feedback.github.title" = "Feedback";
 "feedback.type" = "Type";
-"feedback.category" = "Category";
 "feedback.category.question" = "Question";
 "feedback.category.suggestion" = "Suggestion";
 "feedback.category.bug" = "Bug / Error";
 "feedback.category.feedback" = "General feedback";
-"feedback.message" = "Message";
 "feedback.privacy" = "Do not include passwords, pairing secrets, private network details, or other sensitive information.";
-"feedback.send" = "Open in GitHub";
+"feedback.github.send" = "Open in GitHub";
 "feedback.review" = "GitHub will open so you can review and publish the report yourself.";
